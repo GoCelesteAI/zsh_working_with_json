@@ -1,0 +1,6 @@
+[
+  {"name": "Alice", "email": "alice@example.com", "age": 30, "active": true, "role": "admin"},
+  {"name": "Bob", "email": "bob@example.com", "age": 25, "active": false, "role": "user"},
+  {"name": "Charlie", "email": "charlie@example.com", "age": 35, "active": true, "role": "user"},
+  {"name": "Diana", "email": "diana@example.com", "age": 28, "active": true, "role": "admin"}
+]

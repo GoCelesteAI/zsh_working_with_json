@@ -1,0 +1,5 @@
+{
+  "database": {"host": "localhost", "port": 5432, "name": "myapp"},
+  "server": {"port": 8080, "debug": true, "workers": 4},
+  "logging": {"level": "info", "file": "/var/log/app.log"}
+}
